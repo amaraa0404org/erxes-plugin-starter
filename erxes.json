@@ -1,0 +1,13 @@
+{
+  "$schema": "https://dev.amartuvshin.com/schema.json",
+  "name": "my_plugin",
+  "title": { "en": "My plugin", "mn": "My plugin" },
+  "scopes": ["customers:read"],
+  "network": [],
+  "server": "server/index.ts",
+  "migrations": "server/migrations",
+  "ui": "ui",
+  "frame": {
+    "pages": [{ "path": "notes", "title": { "en": "Notes", "mn": "Тэмдэглэл" }, "icon": "notes" }]
+  }
+}

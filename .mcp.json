@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "erxes-dev": { "type": "http", "url": "https://dev.amartuvshin.com/mcp" }
+  }
+}
