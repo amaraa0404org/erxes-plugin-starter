@@ -5,7 +5,7 @@ description: Make, change, deploy, try and fix an erxes plugin that erxes hosts.
 
 # erxes plugins
 
-The rules are in the project's `AGENTS.md`. No project yet? `npx -y https://dev.amartuvshin.com/cli-0.5.2.tgz init <name>` makes one that works; start from it.
+The rules are in the project's `AGENTS.md`. No project yet? `npx -y --allow-remote=root https://dev.amartuvshin.com/cli-0.5.4.tgz init <name>` makes one that works; start from it.
 The pages below are at `https://dev.amartuvshin.com/docs/<page>.md`, and also `npx erxes docs <page>` or the MCP tool `read_docs`.
 
 | To do | Read | Then |
